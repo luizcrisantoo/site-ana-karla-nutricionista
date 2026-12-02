@@ -1,0 +1,9 @@
+/* Paleta da Ana Karla: azul-petróleo e areia */
+:root {
+  --brand: #2c6680; --brand-strong: #1f4e66; --brand-deep: #173b4d; --gold: #f3d6ae; --accent: #e39b5c; --wine: #102a37; --wine-deep: #0b1e27;
+  --bg-1: #f9fbfc; --bg-2: #eef4f7; --bg-3: #dde8ee; --bg-4: #1f4e66; --bg-5: #1b4459; --bg-6: #173b4d; --bg-7: #112b39;
+  --text: #1b2830; --text-muted: #4b5b65; --text-on-dark: #fbf8f6; --text-on-dark-muted: #dce8ee; --line: #e0e9ee;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
